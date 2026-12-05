@@ -1,0 +1,1012 @@
+{
+  "summary": {
+    "products in catalog": 31627,
+    "catalog rows skipped as invalid": 0,
+    "orders analysed": 95139,
+    "orders with 2+ distinct products": 3141,
+    "product pairs bought together at least once": 3942,
+    "bundles produced": 10,
+    "bundles backed by direct product co-purchase": 4,
+    "bundles backed by category co-purchase": 6
+  },
+  "bundles": [
+    {
+      "id": "B001",
+      "priority": 1,
+      "evidence_tier": "category",
+      "items": [
+        {
+          "product_id": "165f86fe8b799a708a20ee4ba125c289",
+          "category": "cool_stuff",
+          "price": "166.99",
+          "weight_g": 2425.0,
+          "longest_cm": 30.0
+        },
+        {
+          "product_id": "880be32f4db1d9f6e2bec38fb6ac23ab",
+          "category": "toys",
+          "price": "44.90",
+          "weight_g": 200.0,
+          "longest_cm": 16.0
+        },
+        {
+          "product_id": "cac9e5692471a0700418aa3400b9b2b1",
+          "category": "baby",
+          "price": "115.00",
+          "weight_g": 375.0,
+          "longest_cm": 29.0
+        }
+      ],
+      "sum_of_item_prices": "326.89",
+      "bundle_price": "287.66",
+      "customer_saving": "39.23",
+      "saving_pct": "12.00",
+      "discount_pct": 12,
+      "priority_score": 13232.36,
+      "evidence_orders": 46,
+      "category_cobuy_orders": 46,
+      "product_cobuy_orders": 0,
+      "audience": {
+        "text": "Shoppers who already buy across baby, cool_stuff, toys: 46 orders in the data combined at least two of these categories. Most come from SP (43% of them vs 42% of all orders), MG (15% of them vs 12% of all orders), RJ (13% of them vs 13% of all orders).",
+        "segment_orders": 46,
+        "top_states": [
+          {
+            "state": "SP",
+            "orders": 20,
+            "share": 0.43478260869565216,
+            "base_share": 0.42003804959059904,
+            "index": 1.0351029129847267
+          },
+          {
+            "state": "MG",
+            "orders": 7,
+            "share": 0.15217391304347827,
+            "base_share": 0.11761738088481065,
+            "index": 1.2938046392353422
+          },
+          {
+            "state": "RJ",
+            "orders": 6,
+            "share": 0.13043478260869565,
+            "base_share": 0.1278970769085233,
+            "index": 1.0198417802932853
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "165f86fe8b799a708a20ee4ba125c289",
+          "category": "cool_stuff",
+          "role": "accessory",
+          "why": [
+            "accessory item in cool_stuff",
+            "medium size (longest side 30 cm)",
+            "sold in 104 orders (104 units) at a median price of 166.99",
+            "cool_stuff and toys appear together in 7 orders (category lift 2.0); the two products themselves were not bought together",
+            "cool_stuff and baby appear together in 20 orders (category lift 5.4); the two products themselves were not bought together"
+          ]
+        },
+        {
+          "product_id": "880be32f4db1d9f6e2bec38fb6ac23ab",
+          "category": "toys",
+          "role": "accessory",
+          "why": [
+            "accessory item in toys",
+            "small size (longest side 16 cm)",
+            "sold in 94 orders (99 units) at a median price of 44.90",
+            "toys and cool_stuff appear together in 7 orders (category lift 2.0); the two products themselves were not bought together",
+            "toys and baby appear together in 19 orders (category lift 3.8); the two products themselves were not bought together"
+          ]
+        },
+        {
+          "product_id": "cac9e5692471a0700418aa3400b9b2b1",
+          "category": "baby",
+          "role": "consumable",
+          "why": [
+            "consumable item in baby",
+            "medium size (longest side 29 cm)",
+            "sold in 87 orders (88 units) at a median price of 115.00",
+            "baby and cool_stuff appear together in 20 orders (category lift 5.4); the two products themselves were not bought together",
+            "baby and toys appear together in 19 orders (category lift 3.8); the two products themselves were not bought together"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "165f86fe8b799a708a20ee4ba125c289",
+          "b": "880be32f4db1d9f6e2bec38fb6ac23ab",
+          "tier": "category",
+          "orders": 7,
+          "lift": 2.0
+        },
+        {
+          "a": "165f86fe8b799a708a20ee4ba125c289",
+          "b": "cac9e5692471a0700418aa3400b9b2b1",
+          "tier": "category",
+          "orders": 20,
+          "lift": 5.41
+        },
+        {
+          "a": "880be32f4db1d9f6e2bec38fb6ac23ab",
+          "b": "cac9e5692471a0700418aa3400b9b2b1",
+          "tier": "category",
+          "orders": 19,
+          "lift": 3.79
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    },
+    {
+      "id": "B002",
+      "priority": 2,
+      "evidence_tier": "direct",
+      "items": [
+        {
+          "product_id": "35afc973633aaeb6b877ff57b2793310",
+          "category": "home_confort",
+          "price": "89.90",
+          "weight_g": 1825.0,
+          "longest_cm": 53.0
+        },
+        {
+          "product_id": "99a4788cb24856965c36a24e339b6058",
+          "category": "bed_bath_table",
+          "price": "89.90",
+          "weight_g": 1383.0,
+          "longest_cm": 50.0
+        }
+      ],
+      "sum_of_item_prices": "179.80",
+      "bundle_price": "165.42",
+      "customer_saving": "14.38",
+      "saving_pct": "8.00",
+      "discount_pct": 8,
+      "priority_score": 4797.18,
+      "evidence_orders": 29,
+      "category_cobuy_orders": 43,
+      "product_cobuy_orders": 29,
+      "audience": {
+        "text": "Shoppers who already buy across bed_bath_table, home_confort: 43 orders in the data combined at least two of these categories. Most come from SP (40% of them vs 42% of all orders), RJ (19% of them vs 13% of all orders), MG (12% of them vs 12% of all orders).",
+        "segment_orders": 43,
+        "top_states": [
+          {
+            "state": "SP",
+            "orders": 17,
+            "share": 0.3953488372093023,
+            "base_share": 0.42003804959059904,
+            "index": 0.9412214859930887
+          },
+          {
+            "state": "RJ",
+            "orders": 8,
+            "share": 0.18604651162790697,
+            "base_share": 0.1278970769085233,
+            "index": 1.4546580432090273
+          },
+          {
+            "state": "MG",
+            "orders": 5,
+            "share": 0.11627906976744186,
+            "base_share": 0.11761738088481065,
+            "index": 0.9886214851299956
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "35afc973633aaeb6b877ff57b2793310",
+          "category": "home_confort",
+          "role": "home_textile",
+          "why": [
+            "home_textile item in home_confort",
+            "large size (longest side 53 cm)",
+            "sold in 153 orders (162 units) at a median price of 89.90",
+            "bought together with bed_bath_table:99a4788c in 29 orders (lift 48.7)"
+          ]
+        },
+        {
+          "product_id": "99a4788cb24856965c36a24e339b6058",
+          "category": "bed_bath_table",
+          "role": "home_textile",
+          "why": [
+            "home_textile item in bed_bath_table",
+            "large size (longest side 50 cm)",
+            "sold in 456 orders (477 units) at a median price of 89.90",
+            "bought together with home_confort:35afc973 in 29 orders (lift 48.7)"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "35afc973633aaeb6b877ff57b2793310",
+          "b": "99a4788cb24856965c36a24e339b6058",
+          "tier": "direct",
+          "orders": 29,
+          "lift": 48.66
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    },
+    {
+      "id": "B003",
+      "priority": 3,
+      "evidence_tier": "category",
+      "items": [
+        {
+          "product_id": "a39cc58c1b5926b6f9f378daa89f1315",
+          "category": "home_construction",
+          "price": "150.00",
+          "weight_g": 3800.0,
+          "longest_cm": 35.0
+        },
+        {
+          "product_id": "aca2eb7d00ea1a7b8ebd4e68314663af",
+          "category": "furniture_decor",
+          "price": "69.90",
+          "weight_g": 2600.0,
+          "longest_cm": 50.0
+        }
+      ],
+      "sum_of_item_prices": "219.90",
+      "bundle_price": "202.31",
+      "customer_saving": "17.59",
+      "saving_pct": "8.00",
+      "discount_pct": 8,
+      "priority_score": 2630.03,
+      "evidence_orders": 13,
+      "category_cobuy_orders": 13,
+      "product_cobuy_orders": 0,
+      "audience": {
+        "text": "Shoppers who already buy across furniture_decor, home_construction: 13 orders in the data combined at least two of these categories. Most come from SP (46% of them vs 42% of all orders), MG (15% of them vs 12% of all orders), RS (15% of them vs 6% of all orders).",
+        "segment_orders": 13,
+        "top_states": [
+          {
+            "state": "SP",
+            "orders": 6,
+            "share": 0.46153846153846156,
+            "base_share": 0.42003804959059904,
+            "index": 1.098801553783787
+          },
+          {
+            "state": "MG",
+            "orders": 2,
+            "share": 0.15384615384615385,
+            "base_share": 0.11761738088481065,
+            "index": 1.3080222726335327
+          },
+          {
+            "state": "RS",
+            "orders": 2,
+            "share": 0.15384615384615385,
+            "base_share": 0.0553716141645382,
+            "index": 2.7784299982477663
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "a39cc58c1b5926b6f9f378daa89f1315",
+          "category": "home_construction",
+          "role": "home_textile",
+          "why": [
+            "home_textile item in home_construction",
+            "medium size (longest side 35 cm)",
+            "sold in 35 orders (35 units) at a median price of 150.00",
+            "home_construction and furniture_decor appear together in 13 orders (category lift 2.8); the two products themselves were not bought together"
+          ]
+        },
+        {
+          "product_id": "aca2eb7d00ea1a7b8ebd4e68314663af",
+          "category": "furniture_decor",
+          "role": "main",
+          "why": [
+            "main item in furniture_decor",
+            "large size (longest side 50 cm)",
+            "sold in 425 orders (520 units) at a median price of 69.90",
+            "furniture_decor and home_construction appear together in 13 orders (category lift 2.8); the two products themselves were not bought together"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "a39cc58c1b5926b6f9f378daa89f1315",
+          "b": "aca2eb7d00ea1a7b8ebd4e68314663af",
+          "tier": "category",
+          "orders": 13,
+          "lift": 2.75
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    },
+    {
+      "id": "B004",
+      "priority": 4,
+      "evidence_tier": "category",
+      "items": [
+        {
+          "product_id": "53b36df67ebb7c41585e8d54d6772e08",
+          "category": "watches_gifts",
+          "price": "110.00",
+          "weight_g": 584.0,
+          "longest_cm": 16.0
+        },
+        {
+          "product_id": "db5efde3ad0cc579b130d71c4b2db522",
+          "category": "audio",
+          "price": "189.00",
+          "weight_g": 6663.0,
+          "longest_cm": 17.0
+        }
+      ],
+      "sum_of_item_prices": "299.00",
+      "bundle_price": "275.08",
+      "customer_saving": "23.92",
+      "saving_pct": "8.00",
+      "discount_pct": 8,
+      "priority_score": 1650.48,
+      "evidence_orders": 6,
+      "category_cobuy_orders": 6,
+      "product_cobuy_orders": 0,
+      "audience": {
+        "text": "Shoppers who already buy across audio, watches_gifts: 6 orders in the data combined at least two of these categories. Most come from RJ (33% of them vs 13% of all orders), GO (17% of them vs 2% of all orders), SC (17% of them vs 4% of all orders).",
+        "segment_orders": 6,
+        "top_states": [
+          {
+            "state": "RJ",
+            "orders": 2,
+            "share": 0.3333333333333333,
+            "base_share": 0.1278970769085233,
+            "index": 2.606262327416174
+          },
+          {
+            "state": "GO",
+            "orders": 1,
+            "share": 0.16666666666666666,
+            "base_share": 0.020065378025835884,
+            "index": 8.306181246726034
+          },
+          {
+            "state": "SC",
+            "orders": 1,
+            "share": 0.16666666666666666,
+            "base_share": 0.03668316883717508,
+            "index": 4.543409742120343
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "53b36df67ebb7c41585e8d54d6772e08",
+          "category": "watches_gifts",
+          "role": "accessory",
+          "why": [
+            "accessory item in watches_gifts",
+            "small size (longest side 16 cm)",
+            "sold in 304 orders (321 units) at a median price of 110.00",
+            "watches_gifts and audio appear together in 6 orders (category lift 16.4); the two products themselves were not bought together"
+          ]
+        },
+        {
+          "product_id": "db5efde3ad0cc579b130d71c4b2db522",
+          "category": "audio",
+          "role": "accessory",
+          "why": [
+            "accessory item in audio",
+            "small size (longest side 17 cm)",
+            "sold in 48 orders (48 units) at a median price of 189.00",
+            "audio and watches_gifts appear together in 6 orders (category lift 16.4); the two products themselves were not bought together"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "53b36df67ebb7c41585e8d54d6772e08",
+          "b": "db5efde3ad0cc579b130d71c4b2db522",
+          "tier": "category",
+          "orders": 6,
+          "lift": 16.36
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    },
+    {
+      "id": "B005",
+      "priority": 5,
+      "evidence_tier": "category",
+      "items": [
+        {
+          "product_id": "422879e10f46682990de24d770e7f83d",
+          "category": "garden_tools",
+          "price": "53.90",
+          "weight_g": 1550.0,
+          "longest_cm": 30.0
+        },
+        {
+          "product_id": "a39cc58c1b5926b6f9f378daa89f1315",
+          "category": "home_construction",
+          "price": "150.00",
+          "weight_g": 3800.0,
+          "longest_cm": 35.0
+        }
+      ],
+      "sum_of_item_prices": "203.90",
+      "bundle_price": "187.59",
+      "customer_saving": "16.31",
+      "saving_pct": "8.00",
+      "discount_pct": 8,
+      "priority_score": 1313.13,
+      "evidence_orders": 7,
+      "category_cobuy_orders": 7,
+      "product_cobuy_orders": 0,
+      "audience": {
+        "text": "Shoppers who already buy across garden_tools, home_construction: 7 orders in the data combined at least two of these categories. Most come from SC (29% of them vs 4% of all orders), SE (14% of them vs 0% of all orders), BA (14% of them vs 3% of all orders).",
+        "segment_orders": 7,
+        "top_states": [
+          {
+            "state": "SC",
+            "orders": 2,
+            "share": 0.2857142857142857,
+            "base_share": 0.03668316883717508,
+            "index": 7.788702415063446
+          },
+          {
+            "state": "SE",
+            "orders": 1,
+            "share": 0.14285714285714285,
+            "base_share": 0.003500141897644499,
+            "index": 40.81467181467181
+          },
+          {
+            "state": "BA",
+            "orders": 1,
+            "share": 0.14285714285714285,
+            "base_share": 0.033782150327415675,
+            "index": 4.228775891190328
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "422879e10f46682990de24d770e7f83d",
+          "category": "garden_tools",
+          "role": "main",
+          "why": [
+            "main item in garden_tools",
+            "medium size (longest side 30 cm)",
+            "sold in 352 orders (484 units) at a median price of 53.90",
+            "garden_tools and home_construction appear together in 7 orders (category lift 4.6); the two products themselves were not bought together"
+          ]
+        },
+        {
+          "product_id": "a39cc58c1b5926b6f9f378daa89f1315",
+          "category": "home_construction",
+          "role": "home_textile",
+          "why": [
+            "home_textile item in home_construction",
+            "medium size (longest side 35 cm)",
+            "sold in 35 orders (35 units) at a median price of 150.00",
+            "home_construction and garden_tools appear together in 7 orders (category lift 4.6); the two products themselves were not bought together"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "422879e10f46682990de24d770e7f83d",
+          "b": "a39cc58c1b5926b6f9f378daa89f1315",
+          "tier": "category",
+          "orders": 7,
+          "lift": 4.59
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    },
+    {
+      "id": "B006",
+      "priority": 6,
+      "evidence_tier": "direct",
+      "items": [
+        {
+          "product_id": "35afc973633aaeb6b877ff57b2793310",
+          "category": "home_confort",
+          "price": "89.90",
+          "weight_g": 1825.0,
+          "longest_cm": 53.0
+        },
+        {
+          "product_id": "f2e53dd1670f3c376518263b3f71424d",
+          "category": "bed_bath_table",
+          "price": "109.90",
+          "weight_g": 1975.0,
+          "longest_cm": 41.0
+        }
+      ],
+      "sum_of_item_prices": "199.80",
+      "bundle_price": "183.82",
+      "customer_saving": "15.98",
+      "saving_pct": "8.00",
+      "discount_pct": 8,
+      "priority_score": 551.46,
+      "evidence_orders": 3,
+      "category_cobuy_orders": 43,
+      "product_cobuy_orders": 3,
+      "audience": {
+        "text": "Shoppers who already buy across bed_bath_table, home_confort: 43 orders in the data combined at least two of these categories. Most come from SP (40% of them vs 42% of all orders), RJ (19% of them vs 13% of all orders), MG (12% of them vs 12% of all orders).",
+        "segment_orders": 43,
+        "top_states": [
+          {
+            "state": "SP",
+            "orders": 17,
+            "share": 0.3953488372093023,
+            "base_share": 0.42003804959059904,
+            "index": 0.9412214859930887
+          },
+          {
+            "state": "RJ",
+            "orders": 8,
+            "share": 0.18604651162790697,
+            "base_share": 0.1278970769085233,
+            "index": 1.4546580432090273
+          },
+          {
+            "state": "MG",
+            "orders": 5,
+            "share": 0.11627906976744186,
+            "base_share": 0.11761738088481065,
+            "index": 0.9886214851299956
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "35afc973633aaeb6b877ff57b2793310",
+          "category": "home_confort",
+          "role": "home_textile",
+          "why": [
+            "home_textile item in home_confort",
+            "large size (longest side 53 cm)",
+            "sold in 153 orders (162 units) at a median price of 89.90",
+            "bought together with bed_bath_table:f2e53dd1 in 3 orders (lift 26.2)"
+          ]
+        },
+        {
+          "product_id": "f2e53dd1670f3c376518263b3f71424d",
+          "category": "bed_bath_table",
+          "role": "home_textile",
+          "why": [
+            "home_textile item in bed_bath_table",
+            "large size (longest side 41 cm)",
+            "sold in 28 orders (32 units) at a median price of 109.90",
+            "bought together with home_confort:35afc973 in 3 orders (lift 26.2)"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "35afc973633aaeb6b877ff57b2793310",
+          "b": "f2e53dd1670f3c376518263b3f71424d",
+          "tier": "direct",
+          "orders": 3,
+          "lift": 26.18
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    },
+    {
+      "id": "B007",
+      "priority": 7,
+      "evidence_tier": "direct",
+      "items": [
+        {
+          "product_id": "0f91b6a95a57a43203a9b17de98960d9",
+          "category": "health_beauty",
+          "price": "119.50",
+          "weight_g": 390.0,
+          "longest_cm": 19.0
+        },
+        {
+          "product_id": "fbc1488c1a1e72ba175f53ab29a248e8",
+          "category": "perfumery",
+          "price": "118.80",
+          "weight_g": 560.0,
+          "longest_cm": 19.0
+        }
+      ],
+      "sum_of_item_prices": "238.30",
+      "bundle_price": "219.24",
+      "customer_saving": "19.06",
+      "saving_pct": "8.00",
+      "discount_pct": 8,
+      "priority_score": 438.48,
+      "evidence_orders": 2,
+      "category_cobuy_orders": 11,
+      "product_cobuy_orders": 2,
+      "audience": {
+        "text": "Shoppers who already buy across health_beauty, perfumery: 11 orders in the data combined at least two of these categories. Most come from SP (36% of them vs 42% of all orders), SC (18% of them vs 4% of all orders), RJ (18% of them vs 13% of all orders).",
+        "segment_orders": 11,
+        "top_states": [
+          {
+            "state": "SP",
+            "orders": 4,
+            "share": 0.36363636363636365,
+            "base_share": 0.42003804959059904,
+            "index": 0.8657224363144987
+          },
+          {
+            "state": "SC",
+            "orders": 2,
+            "share": 0.18181818181818182,
+            "base_share": 0.03668316883717508,
+            "index": 4.956446991404012
+          },
+          {
+            "state": "RJ",
+            "orders": 2,
+            "share": 0.18181818181818182,
+            "base_share": 0.1278970769085233,
+            "index": 1.4215976331360949
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "0f91b6a95a57a43203a9b17de98960d9",
+          "category": "health_beauty",
+          "role": "consumable",
+          "why": [
+            "consumable item in health_beauty",
+            "small size (longest side 19 cm)",
+            "sold in 13 orders (15 units) at a median price of 119.50",
+            "bought together with perfumery:fbc1488c in 2 orders (lift 448.7)"
+          ]
+        },
+        {
+          "product_id": "fbc1488c1a1e72ba175f53ab29a248e8",
+          "category": "perfumery",
+          "role": "consumable",
+          "why": [
+            "consumable item in perfumery",
+            "small size (longest side 19 cm)",
+            "sold in 55 orders (58 units) at a median price of 118.80",
+            "bought together with health_beauty:0f91b6a9 in 2 orders (lift 448.7)"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "0f91b6a95a57a43203a9b17de98960d9",
+          "b": "fbc1488c1a1e72ba175f53ab29a248e8",
+          "tier": "direct",
+          "orders": 2,
+          "lift": 448.71
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    },
+    {
+      "id": "B008",
+      "priority": 8,
+      "evidence_tier": "category",
+      "items": [
+        {
+          "product_id": "7ce94ab189134e2d3c05f496d635419c",
+          "category": "electronics",
+          "price": "13.65",
+          "weight_g": 200.0,
+          "longest_cm": 25.0
+        },
+        {
+          "product_id": "e53e557d5a159f5aa2c5e995dfdf244b",
+          "category": "computers_accessories",
+          "price": "78.90",
+          "weight_g": 180.0,
+          "longest_cm": 17.0
+        }
+      ],
+      "sum_of_item_prices": "92.55",
+      "bundle_price": "85.15",
+      "customer_saving": "7.40",
+      "saving_pct": "8.00",
+      "discount_pct": 8,
+      "priority_score": 425.75,
+      "evidence_orders": 5,
+      "category_cobuy_orders": 5,
+      "product_cobuy_orders": 0,
+      "audience": {
+        "text": "Shoppers who already buy across computers_accessories, electronics: 5 orders in the data combined at least two of these categories. Most come from SP (40% of them vs 42% of all orders), RJ (40% of them vs 13% of all orders), MT (20% of them vs 1% of all orders).",
+        "segment_orders": 5,
+        "top_states": [
+          {
+            "state": "SP",
+            "orders": 2,
+            "share": 0.4,
+            "base_share": 0.42003804959059904,
+            "index": 0.9522946799459486
+          },
+          {
+            "state": "RJ",
+            "orders": 2,
+            "share": 0.4,
+            "base_share": 0.1278970769085233,
+            "index": 3.1275147928994085
+          },
+          {
+            "state": "MT",
+            "orders": 1,
+            "share": 0.2,
+            "base_share": 0.009186558614238114,
+            "index": 21.770938215102976
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "7ce94ab189134e2d3c05f496d635419c",
+          "category": "electronics",
+          "role": "main",
+          "why": [
+            "main item in electronics",
+            "medium size (longest side 25 cm)",
+            "sold in 103 orders (105 units) at a median price of 13.65",
+            "electronics and computers_accessories appear together in 5 orders (category lift 2.0); the two products themselves were not bought together"
+          ]
+        },
+        {
+          "product_id": "e53e557d5a159f5aa2c5e995dfdf244b",
+          "category": "computers_accessories",
+          "role": "accessory",
+          "why": [
+            "accessory item in computers_accessories",
+            "small size (longest side 17 cm)",
+            "sold in 154 orders (181 units) at a median price of 78.90",
+            "computers_accessories and electronics appear together in 5 orders (category lift 2.0); the two products themselves were not bought together"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "7ce94ab189134e2d3c05f496d635419c",
+          "b": "e53e557d5a159f5aa2c5e995dfdf244b",
+          "tier": "category",
+          "orders": 5,
+          "lift": 1.97
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    },
+    {
+      "id": "B009",
+      "priority": 9,
+      "evidence_tier": "category",
+      "items": [
+        {
+          "product_id": "54d9ac713e253fa1fae9c8003b011c2a",
+          "category": "cool_stuff",
+          "price": "29.50",
+          "weight_g": 1867.0,
+          "longest_cm": 36.0
+        },
+        {
+          "product_id": "c9c6fde711572c1ad99ca12728c6af00",
+          "category": "telephony",
+          "price": "29.99",
+          "weight_g": 150.0,
+          "longest_cm": 17.0
+        }
+      ],
+      "sum_of_item_prices": "59.49",
+      "bundle_price": "54.73",
+      "customer_saving": "4.76",
+      "saving_pct": "8.00",
+      "discount_pct": 8,
+      "priority_score": 328.38,
+      "evidence_orders": 6,
+      "category_cobuy_orders": 6,
+      "product_cobuy_orders": 0,
+      "audience": {
+        "text": "Shoppers who already buy across cool_stuff, telephony: 6 orders in the data combined at least two of these categories. Most come from SP (50% of them vs 42% of all orders), PR (17% of them vs 5% of all orders), MG (17% of them vs 12% of all orders).",
+        "segment_orders": 6,
+        "top_states": [
+          {
+            "state": "SP",
+            "orders": 3,
+            "share": 0.5,
+            "base_share": 0.42003804959059904,
+            "index": 1.1903683499324358
+          },
+          {
+            "state": "PR",
+            "orders": 1,
+            "share": 0.16666666666666666,
+            "base_share": 0.051030597336528656,
+            "index": 3.2660144181256436
+          },
+          {
+            "state": "MG",
+            "orders": 1,
+            "share": 0.16666666666666666,
+            "base_share": 0.11761738088481065,
+            "index": 1.417024128686327
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "54d9ac713e253fa1fae9c8003b011c2a",
+          "category": "cool_stuff",
+          "role": "accessory",
+          "why": [
+            "accessory item in cool_stuff",
+            "medium size (longest side 36 cm)",
+            "sold in 114 orders (114 units) at a median price of 29.50",
+            "cool_stuff and telephony appear together in 6 orders (category lift 2.0); the two products themselves were not bought together"
+          ]
+        },
+        {
+          "product_id": "c9c6fde711572c1ad99ca12728c6af00",
+          "category": "telephony",
+          "role": "accessory",
+          "why": [
+            "accessory item in telephony",
+            "small size (longest side 17 cm)",
+            "sold in 75 orders (79 units) at a median price of 29.99",
+            "telephony and cool_stuff appear together in 6 orders (category lift 2.0); the two products themselves were not bought together"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "54d9ac713e253fa1fae9c8003b011c2a",
+          "b": "c9c6fde711572c1ad99ca12728c6af00",
+          "tier": "category",
+          "orders": 6,
+          "lift": 1.98
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    },
+    {
+      "id": "B010",
+      "priority": 10,
+      "evidence_tier": "direct",
+      "items": [
+        {
+          "product_id": "9d0bb30eed80184666c8acad23921283",
+          "category": "books_general_interest",
+          "price": "19.95",
+          "weight_g": 500.0,
+          "longest_cm": 22.0
+        },
+        {
+          "product_id": "b3cf0a98f31b76ed0cec13d9c77102c4",
+          "category": "market_place",
+          "price": "27.93",
+          "weight_g": 1300.0,
+          "longest_cm": 33.0
+        }
+      ],
+      "sum_of_item_prices": "47.88",
+      "bundle_price": "44.05",
+      "customer_saving": "3.83",
+      "saving_pct": "8.00",
+      "discount_pct": 8,
+      "priority_score": 88.1,
+      "evidence_orders": 2,
+      "category_cobuy_orders": 2,
+      "product_cobuy_orders": 2,
+      "audience": {
+        "text": "Shoppers who already buy across books_general_interest, market_place: 2 orders in the data combined at least two of these categories. Most come from SP (50% of them vs 42% of all orders), RS (50% of them vs 6% of all orders).",
+        "segment_orders": 2,
+        "top_states": [
+          {
+            "state": "SP",
+            "orders": 1,
+            "share": 0.5,
+            "base_share": 0.42003804959059904,
+            "index": 1.1903683499324358
+          },
+          {
+            "state": "RS",
+            "orders": 1,
+            "share": 0.5,
+            "base_share": 0.0553716141645382,
+            "index": 9.029897494305239
+          }
+        ]
+      },
+      "item_reasons": [
+        {
+          "product_id": "9d0bb30eed80184666c8acad23921283",
+          "category": "books_general_interest",
+          "role": "media",
+          "why": [
+            "media item in books_general_interest",
+            "medium size (longest side 22 cm)",
+            "sold in 18 orders (18 units) at a median price of 19.95",
+            "bought together with market_place:b3cf0a98 in 2 orders (lift 1570.5)"
+          ]
+        },
+        {
+          "product_id": "b3cf0a98f31b76ed0cec13d9c77102c4",
+          "category": "market_place",
+          "role": "other",
+          "why": [
+            "other item in market_place",
+            "medium size (longest side 33 cm)",
+            "sold in 13 orders (13 units) at a median price of 27.93",
+            "bought together with books_general_interest:9d0bb30e in 2 orders (lift 1570.5)"
+          ]
+        }
+      ],
+      "pair_evidence": [
+        {
+          "a": "9d0bb30eed80184666c8acad23921283",
+          "b": "b3cf0a98f31b76ed0cec13d9c77102c4",
+          "tier": "direct",
+          "orders": 2,
+          "lift": 1570.5
+        }
+      ],
+      "rules_applied": [
+        "2-3 items, at most 1 main item",
+        "size classes differ by at most 1",
+        "price ratio at most 6.0",
+        "box limits: 8000 g, 60000 cm3, longest side 80 cm",
+        "16 forbidden category pairs, 2 forbidden type pairs"
+      ]
+    }
+  ]
+}

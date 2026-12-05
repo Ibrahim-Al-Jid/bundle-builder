@@ -1,0 +1,12 @@
+[project]
+name = "bundle-builder"
+version = "0.1.0"
+description = "Turn a product catalog and real order history into ready-to-sell bundles."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+bundle-builder = "bundle_builder.cli:main"
+
+[tool.setuptools]
+packages = ["bundle_builder"]

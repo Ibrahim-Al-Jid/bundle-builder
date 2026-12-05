@@ -1,0 +1,23 @@
+{
+  "statuses_kept": [
+    "delivered"
+  ],
+  "orders_total": 99441,
+  "orders_kept_by_status": 96478,
+  "products_dropped": {
+    "no_category": 610,
+    "missing_weight_or_dimensions": 1,
+    "zero_weight_or_dimension": 4
+  },
+  "products_clean": 32336,
+  "categories_untranslated": [
+    "pc_gamer",
+    "portateis_cozinha_e_preparadores_de_alimentos"
+  ],
+  "order_items_total": 112650,
+  "order_items_dropped": 3999,
+  "catalog_products": 31627,
+  "baskets_orders": 95139,
+  "baskets_orders_with_2plus_distinct_products": 3141,
+  "price_rule": "product price = median unit price over its order lines in kept orders"
+}

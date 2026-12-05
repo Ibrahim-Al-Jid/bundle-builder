@@ -1,0 +1,197 @@
+{
+  "description": "Same as default_rules.json but allows two products from the same category (multipacks, matching sets). Most real co-purchases in Olist are of this kind.",
+  "types": {
+    "main": [
+      "electronics",
+      "consoles_games",
+      "computers",
+      "home_appliances*",
+      "small_appliances*",
+      "air_conditioning",
+      "furniture_*",
+      "office_furniture",
+      "kitchen_dining_laundry_garden_furniture",
+      "musical_instruments",
+      "tablets_printing_image",
+      "cine_photo",
+      "pc_gamer",
+      "fixed_telephony",
+      "garden_tools",
+      "construction_tools_construction"
+    ],
+    "accessory": [
+      "computers_accessories",
+      "telephony",
+      "luggage_accessories",
+      "audio",
+      "fashion_bags_accessories",
+      "watches_gifts",
+      "stationery",
+      "auto",
+      "cool_stuff",
+      "construction_tools_lights",
+      "costruction_tools_*",
+      "construction_tools_safety",
+      "signaling_and_security",
+      "toys",
+      "sports_leisure",
+      "art*",
+      "party_supplies",
+      "christmas_supplies"
+    ],
+    "consumable": [
+      "health_beauty",
+      "perfumery",
+      "food",
+      "food_drink",
+      "drinks",
+      "pet_shop",
+      "baby",
+      "diapers_and_hygiene",
+      "flowers"
+    ],
+    "home_textile": [
+      "bed_bath_table",
+      "housewares",
+      "home_confort",
+      "home_comfort_2",
+      "home_construction",
+      "la_cuisine",
+      "furniture_decor"
+    ],
+    "media": [
+      "books_*",
+      "dvds_blu_ray",
+      "music",
+      "cds_dvds_musicals"
+    ],
+    "fashion": [
+      "fashion_*",
+      "fashio_*"
+    ]
+  },
+  "size_classes": [
+    [
+      "small",
+      20
+    ],
+    [
+      "medium",
+      40
+    ],
+    [
+      "large",
+      70
+    ],
+    [
+      "xlarge",
+      null
+    ]
+  ],
+  "pair_rules": {
+    "allow_same_category": true,
+    "forbidden_category_pairs": [
+      [
+        "food*",
+        "auto"
+      ],
+      [
+        "food*",
+        "construction_*"
+      ],
+      [
+        "food*",
+        "costruction_*"
+      ],
+      [
+        "food*",
+        "garden_tools"
+      ],
+      [
+        "drinks",
+        "auto"
+      ],
+      [
+        "drinks",
+        "construction_*"
+      ],
+      [
+        "drinks",
+        "costruction_*"
+      ],
+      [
+        "baby",
+        "auto"
+      ],
+      [
+        "baby",
+        "construction_*"
+      ],
+      [
+        "baby",
+        "costruction_*"
+      ],
+      [
+        "perfumery",
+        "auto"
+      ],
+      [
+        "perfumery",
+        "construction_*"
+      ],
+      [
+        "health_beauty",
+        "auto"
+      ],
+      [
+        "health_beauty",
+        "construction_*"
+      ],
+      [
+        "pet_shop",
+        "construction_*"
+      ],
+      [
+        "flowers",
+        "auto"
+      ]
+    ],
+    "forbidden_type_pairs": [
+      [
+        "consumable",
+        "main"
+      ],
+      [
+        "fashion",
+        "main"
+      ]
+    ],
+    "max_size_class_gap": 1,
+    "max_price_ratio": 6.0,
+    "accessory_max_volume_ratio_to_main": 1.0
+  },
+  "bundle_rules": {
+    "min_items": 2,
+    "max_items": 3,
+    "max_weight_g": 8000,
+    "max_volume_cm3": 60000,
+    "max_longest_cm": 80,
+    "max_main_items": 1
+  },
+  "pricing": {
+    "discount_pct_by_items": {
+      "2": 8,
+      "3": 12
+    },
+    "price_ending": null
+  },
+  "selection": {
+    "min_item_orders": 2,
+    "min_item_price": 10.0,
+    "min_pair_orders": 2,
+    "min_category_pair_orders": 5,
+    "min_lift": 1.5,
+    "candidates_per_category": 6,
+    "max_bundles": 40
+  }
+}

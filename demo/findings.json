@@ -1,0 +1,97 @@
+{
+  "orders": 95139,
+  "multi_product_orders": 3141,
+  "multi_share_pct": 3.3,
+  "basket_size_distribution": {
+    "1": 91998,
+    "2": 2763,
+    "3": 289,
+    "4": 67,
+    "5": 8,
+    "6": 10,
+    "7": 3,
+    "8": 1
+  },
+  "order_lines_with_quantity_over_1": 6852,
+  "multi_orders_all_same_category": 2418,
+  "products": 31627,
+  "categories": 73,
+  "products_sold_in_one_order_only": 18714,
+  "product_pairs_ever_together": 3942,
+  "product_pairs_together_min_orders": 201,
+  "product_pairs_passing_rules": 7,
+  "product_pair_rule_rejections": {
+    "same category": 192,
+    "size classes differ by 2": 1,
+    "price ratio too high": 1,
+    "accessory is larger than the main item": 1
+  },
+  "category_pairs_ever_together": 242,
+  "category_pairs_passing_support_and_lift": 16,
+  "top_category_pairs_by_orders": [
+    {
+      "a": "bed_bath_table",
+      "b": "furniture_decor",
+      "orders": 70,
+      "lift": 0.64
+    },
+    {
+      "a": "bed_bath_table",
+      "b": "home_confort",
+      "orders": 43,
+      "lift": 2.95
+    },
+    {
+      "a": "furniture_decor",
+      "b": "housewares",
+      "orders": 24,
+      "lift": 0.81
+    },
+    {
+      "a": "bed_bath_table",
+      "b": "housewares",
+      "orders": 20,
+      "lift": 0.37
+    },
+    {
+      "a": "baby",
+      "b": "cool_stuff",
+      "orders": 20,
+      "lift": 5.41
+    },
+    {
+      "a": "baby",
+      "b": "toys",
+      "orders": 19,
+      "lift": 3.79
+    },
+    {
+      "a": "baby",
+      "b": "bed_bath_table",
+      "orders": 17,
+      "lift": 0.52
+    },
+    {
+      "a": "furniture_decor",
+      "b": "garden_tools",
+      "orders": 16,
+      "lift": 0.82
+    },
+    {
+      "a": "health_beauty",
+      "b": "sports_leisure",
+      "orders": 14,
+      "lift": 1.01
+    },
+    {
+      "a": "furniture_decor",
+      "b": "home_construction",
+      "orders": 13,
+      "lift": 2.75
+    }
+  ],
+  "median_price": 79.0,
+  "p10_price": 22.5,
+  "p90_price": 293.0,
+  "max_price": 6735.0
+}
